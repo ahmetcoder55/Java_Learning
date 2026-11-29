@@ -1,3 +1,4 @@
+# Java ve VS Code ignore kuralları
 *.class
 .vscode/
 bin/

@@ -1,0 +1,9 @@
+# Otomatik satır sonu yönetimi (Windows/Linux/macOS uyumu için)
+* text=auto
+
+# Java dosyalarının her zaman LF (Linux tarzı) satır sonu ile saklanması
+*.java text eol=lf
+
+# Derlenmiş ve ikili dosyaların git tarafından metin olarak algılanmasını engelle
+*.class binary
+*.jar binary
